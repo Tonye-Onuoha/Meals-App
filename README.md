@@ -6,6 +6,12 @@ organized into various categories. Each meal includes detailed information such 
 
 ---
 
+## Project Demo 🎞
+
+-   Demo Link: [Google-Drive](https://drive.google.com/file/d/1qaWNgPowQZKwcm-LCJIJ9owdvJIAH4UH/view?usp=sharing)
+
+---
+
 # 🖼️ Screenshot
 
 ![Screenshot](./meals-app.png)
@@ -25,8 +31,8 @@ organized into various categories. Each meal includes detailed information such 
 
 ## 📖 Overview
 
-The **Meals App** enables users to browse through a wide range of meals grouped into categories.
-Users can select a meal to view its **details**, including:
+The **Meals App** enables users to browse through a wide range of meals grouped into categories. Users can select a meal
+to view its **details**, including:
 
 -   A full-sized image of the meal
 -   A list of ingredients required
